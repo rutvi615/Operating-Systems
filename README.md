@@ -1,4 +1,4 @@
-# Operating-
+# Operating-Systems
 # ARM xv6 Kernel Enhancements
 
 This repository contains four kernel-level enhancements implemented on the ARM port of the MIT xv6 operating system as part of an Operating Systems project. The work focuses on process scheduling, virtual memory, system calls, and kernel testing.
